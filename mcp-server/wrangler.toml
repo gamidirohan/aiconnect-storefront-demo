@@ -1,0 +1,10 @@
+name = "tensorpass-demo-mcp"
+main = "src/index.ts"
+compatibility_date = "2025-09-01"
+
+[vars]
+# Comma-separated list of browser origins allowed to call /mcp. Use "*" for any origin (demo only).
+ALLOWED_ORIGINS = "http://localhost:5173"
+
+# Secrets (never commit): set with `npx wrangler secret put CONFIRM_SECRET`.
+# For local dev, put it in .dev.vars (see .dev.vars.example).

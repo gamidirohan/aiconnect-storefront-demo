@@ -1,0 +1,13 @@
+{
+  "name": "tensorpass-aiconnect-demo",
+  "private": true,
+  "description": "Mini storefront (React + Vite) and mock MCP server (Cloudflare Workers) for TensorPass AI Connect.",
+  "scripts": {
+    "install:all": "npm --prefix mcp-server install && npm --prefix frontend install",
+    "dev:mcp": "npm --prefix mcp-server run dev",
+    "dev:web": "npm --prefix frontend run dev",
+    "test": "npm --prefix mcp-server test",
+    "typecheck": "npm --prefix mcp-server run typecheck && npm --prefix frontend run typecheck",
+    "build": "npm --prefix frontend run build"
+  }
+}
